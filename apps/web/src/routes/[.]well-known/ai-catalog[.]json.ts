@@ -8,7 +8,7 @@ import { textResponse } from "../../server/seo/text.ts";
 export async function catalogResponse(request: Request) {
   const { mcpFacts } = await import("../../server/seo/mcp.ts");
   return textResponse(
-    JSON.stringify(aiCatalog(publicOrigin(env, request), mcpFacts())),
+    JSON.stringify(aiCatalog(publicOrigin(env, request), mcpFacts(env))),
     "application/ai-catalog+json",
     AGENT_DATA
   );

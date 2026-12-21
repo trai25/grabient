@@ -18,7 +18,7 @@ export const Route = createFileRoute("/mcp/server-card")({
         }
         const { mcpFacts } = await import("../../server/seo/mcp.ts");
         return textResponse(
-          JSON.stringify(serverCard(publicOrigin(env, request), mcpFacts())),
+          JSON.stringify(serverCard(publicOrigin(env, request), mcpFacts(env))),
           "application/mcp-server-card+json",
           headers
         );

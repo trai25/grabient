@@ -58,7 +58,10 @@ const BUDGETS = {
   // a press drawn before the page it asks for is begun (app/after-press.ts) rides in navigation.ts's chunk, which the
   // Worker bundles though only a browser runs it: 126 bytes took the first request from 165.04 KiB to 165.16 on
   // 5 Dec 2026
-  firstRequest: 165.5
+  // the agents' files (server/seo/agents.ts, whose words ride in the router's chunk with the routes that serve
+  // them) say what the MCP server answers with nobody signed in and what it allows then (20 Dec 2026): 0.3 KiB of
+  // words took the first request from 165.4 KiB to 165.69
+  firstRequest: 165.8
 };
 
 const out = process.argv[2] ?? ".cloudflare/output";

@@ -2,7 +2,7 @@
   "(opens in a new tab)": {
     "note": "Spoken after a link that opens a new tab.",
     "refs": [
-      "apps/web/src/features/list/ListAd.tsx:248",
+      "apps/web/src/features/list/ListAd.tsx:249",
       "packages/ui/src/Button.tsx:93",
       "packages/ui/src/CodeTabs.tsx:134",
       "packages/ui/src/Footer.tsx:59",
@@ -145,13 +145,25 @@
   "Ad": {
     "note": "The label on the advertisement in a palette list's first card: one short word, as an ad's label reads, shown small and in capitals.",
     "refs": [
-      "apps/web/src/features/list/ListAd.tsx:246"
+      "apps/web/src/features/list/ListAd.tsx:247"
     ]
   },
   "Add 1 to {max} palettes.": {
     "note": "Error: a collection needs palettes.",
     "refs": [
       "apps/web/src/features/collections/schema.ts:210"
+    ]
+  },
+  "Add Grabient to an AI app like Claude, ChatGPT or Cursor. It searches and makes palettes with no sign-in, and saves them to your account.": {
+    "note": "MCP page description in search results. At most 160 characters.",
+    "refs": [
+      "apps/web/src/lib/page-meta.ts:368"
+    ]
+  },
+  "Add Grabient to an AI app like Claude. It can search and make palettes with no sign-in, and save them to your account once you sign in.": {
+    "note": "MCP page line under the title.",
+    "refs": [
+      "apps/web/src/features/connect/McpServer.tsx:91"
     ]
   },
   "Add Grabient to your app": {
@@ -216,8 +228,8 @@
     "note": "Press (a plus) on a palette: adds it to the selection, the palettes gathered to export or save together. Also its tooltip.",
     "refs": [
       "apps/web/src/features/editor/Boot.tsx:98",
-      "apps/web/src/features/editor/Editor.tsx:564",
       "apps/web/src/features/editor/Editor.tsx:565",
+      "apps/web/src/features/editor/Editor.tsx:566",
       "packages/ui/src/PaletteCard.tsx:396",
       "packages/ui/src/PaletteCard.tsx:397"
     ]
@@ -643,7 +655,7 @@
   "Client documents": {
     "note": "Admin feature switch.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:46"
+      "apps/web/src/features/account/settings/flags.ts:52"
     ]
   },
   "Close": {
@@ -660,7 +672,7 @@
     "note": "Press and key list entry: closes the selection view.",
     "refs": [
       "apps/web/src/app/navigation.ts:186",
-      "apps/web/src/features/editor/Editor.tsx:202",
+      "apps/web/src/features/editor/Editor.tsx:203",
       "apps/web/src/features/selection/SelectionScreen.tsx:257",
       "apps/web/src/features/selection/SelectionScreen.tsx:314",
       "packages/ui/src/ExportPanel.tsx:154"
@@ -822,18 +834,6 @@
     "refs": [
       "apps/web/src/features/account/settings/Account.tsx:193",
       "packages/email/src/letters.ts:71"
-    ]
-  },
-  "Connect an AI app like Claude to your Grabient account. It can search, make and save palettes for you.": {
-    "note": "MCP page line under the title.",
-    "refs": [
-      "apps/web/src/features/connect/McpServer.tsx:91"
-    ]
-  },
-  "Connect an AI app like Claude, ChatGPT or Cursor to your Grabient account. It can search, make and save palettes and collections for you.": {
-    "note": "MCP page description in search results. At most 160 characters.",
-    "refs": [
-      "apps/web/src/lib/page-meta.ts:368"
     ]
   },
   "Connect an app": {
@@ -1009,8 +1009,8 @@
   "Couldn't copy the palette.": {
     "note": "Error line after a failed copy of a palette.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:646",
-      "apps/web/src/features/editor/Editor.tsx:657",
+      "apps/web/src/features/editor/Editor.tsx:647",
+      "apps/web/src/features/editor/Editor.tsx:658",
       "apps/web/src/features/editor/Sheet.tsx:144",
       "apps/web/src/features/gallery/take.ts:102",
       "apps/web/src/features/gallery/take.ts:115"
@@ -1070,7 +1070,7 @@
     "refs": [
       "apps/web/src/features/collections/take.ts:50",
       "apps/web/src/features/collections/take.ts:85",
-      "apps/web/src/features/editor/Editor.tsx:664",
+      "apps/web/src/features/editor/Editor.tsx:665",
       "apps/web/src/features/editor/Sheet.tsx:479",
       "apps/web/src/features/editor/Sheet.tsx:556",
       "apps/web/src/lib/files.ts:65"
@@ -1191,7 +1191,7 @@
   "Couldn't save the palette.": {
     "note": "Error line after a failed like.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:288"
+      "apps/web/src/features/editor/Editor.tsx:289"
     ]
   },
   "Couldn't save your vote.": {
@@ -1289,7 +1289,7 @@
   "Count the palettes people open, copy and download, for the seeding agents. No address, account or cookie is kept.": {
     "note": "Admin: line under Palette use counts.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:41"
+      "apps/web/src/features/account/settings/flags.ts:47"
     ]
   },
   "Custom": {
@@ -1472,7 +1472,7 @@
     "note": "The editor: the side panel's screen reader name, and the heading of the editor's shortcuts.",
     "refs": [
       "apps/web/src/features/bindings/BindingsPage.tsx:30",
-      "apps/web/src/features/editor/Editor.tsx:1032",
+      "apps/web/src/features/editor/Editor.tsx:1033",
       "packages/ui/src/KeyList.tsx:10"
     ]
   },
@@ -1963,7 +1963,7 @@
   "Images can't be copied here.": {
     "note": "Error line: this browser, or the app the view is shown in, cannot put an image on the clipboard.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:645",
+      "apps/web/src/features/editor/Editor.tsx:646",
       "apps/web/src/features/editor/Sheet.tsx:143",
       "apps/web/src/mcp-view/PaletteView.tsx:247",
       "apps/web/src/mcp-view/PaletteView.tsx:255",
@@ -2122,21 +2122,21 @@
   "Keyframe {number} · {hex}": {
     "note": "Tooltip on one keyframe: its place and its hex color.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:851",
+      "apps/web/src/features/editor/Editor.tsx:852",
       "packages/ui/src/Keyframes.tsx:164"
     ]
   },
   "Keyframe {number}, {hex}": {
     "note": "Screen reader name of one keyframe: its place and its hex color.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:847",
+      "apps/web/src/features/editor/Editor.tsx:848",
       "packages/ui/src/Keyframes.tsx:187"
     ]
   },
   "Keyframes": {
     "note": "Screen reader name of the row of the palette's keyframes, the colors a person sets. Also the code pane's JSON tab choice that holds the keyframes, beside Tokens.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:836",
+      "apps/web/src/features/editor/Editor.tsx:837",
       "apps/web/src/features/editor/code.ts:190",
       "packages/ui/src/Keyframes.tsx:156"
     ]
@@ -2204,6 +2204,12 @@
       "apps/web/src/features/account/settings/flags.ts:29"
     ]
   },
+  "Let AI apps search, make and show palettes over MCP with nobody signed in, up to a daily allowance. When off, an app signs in before it does anything.": {
+    "note": "Admin: line under MCP without sign-in. MCP is a protocol's name. The allowance is a number of uses a day.",
+    "refs": [
+      "apps/web/src/features/account/settings/flags.ts:33"
+    ]
+  },
   "Let go of keyframes": {
     "note": "Shortcut list entry: lets go of (deselects) every held keyframe.",
     "refs": [
@@ -2213,7 +2219,7 @@
   "Let new apps sign in with the identity document their maker publishes. When off, new apps register themselves, and apps already connected keep working.": {
     "note": "Admin: line under Client documents.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:47"
+      "apps/web/src/features/account/settings/flags.ts:53"
     ]
   },
   "Letters, numbers, underscores and hyphens.": {
@@ -2353,6 +2359,12 @@
       "apps/web/src/features/collections/CollectionPage.tsx:1045"
     ]
   },
+  "MCP without sign-in": {
+    "note": "Admin feature switch. MCP is a protocol's name.",
+    "refs": [
+      "apps/web/src/features/account/settings/flags.ts:32"
+    ]
+  },
   "Make CSS gradients and explore popular color palettes. Edit colors, steps, angle and style, then copy CSS or export SVG and PNG.": {
     "note": "Home page description in search results.",
     "refs": [
@@ -2481,7 +2493,7 @@
     "refs": [
       "apps/web/src/app/site.ts:36",
       "apps/web/src/features/account/settings/Newsletter.tsx:62",
-      "apps/web/src/features/account/settings/flags.ts:60",
+      "apps/web/src/features/account/settings/flags.ts:66",
       "apps/web/src/features/newsletter/NewsletterPage.tsx:142",
       "apps/web/src/lib/page-meta.ts:374"
     ]
@@ -2681,13 +2693,13 @@
   "Offer 1 year when a reader presses Rising again. When off, Rising skips it.": {
     "note": "Admin: line under Rising over 1 year.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:57"
+      "apps/web/src/features/account/settings/flags.ts:63"
     ]
   },
   "Offer 3 months when a reader presses Rising again. When off, Rising skips it.": {
     "note": "Admin: line under Rising over 3 months.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:53"
+      "apps/web/src/features/account/settings/flags.ts:59"
     ]
   },
   "Offline": {
@@ -2888,7 +2900,7 @@
   "Palette actions": {
     "note": "Screen reader name of the group of presses over the editor's picture.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:750",
+      "apps/web/src/features/editor/Editor.tsx:751",
       "packages/ui/src/PaletteSheet.tsx:128"
     ]
   },
@@ -2959,13 +2971,13 @@
   "Palette use counts": {
     "note": "Admin feature switch.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:40"
+      "apps/web/src/features/account/settings/flags.ts:46"
     ]
   },
   "Palette view in AI apps": {
     "note": "Admin feature switch.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:32"
+      "apps/web/src/features/account/settings/flags.ts:38"
     ]
   },
   "Palette {number}: {name}": {
@@ -2985,7 +2997,7 @@
   "Palettes like {name}": {
     "note": "Title of a search by a palette, and the screen reader name of the magnifier that opens it from a palette. {name} is the palette's name.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:736",
+      "apps/web/src/features/editor/Editor.tsx:737",
       "apps/web/src/lib/page-meta.ts:554",
       "apps/web/src/lib/page-meta.ts:567",
       "packages/ui/src/PaletteCard.tsx:277"
@@ -3377,7 +3389,7 @@
   "Rebuild the search index as the site changes. When off, search keeps the last one.": {
     "note": "Admin: line under Search index updates.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:37"
+      "apps/web/src/features/account/settings/flags.ts:43"
     ]
   },
   "Reduce motion": {
@@ -3425,8 +3437,8 @@
   "Remove from selection": {
     "note": "Press (a check) on a palette in the selection: takes it out. Also its tooltip.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:564",
       "apps/web/src/features/editor/Editor.tsx:565",
+      "apps/web/src/features/editor/Editor.tsx:566",
       "packages/ui/src/ExportPreview.tsx:83",
       "packages/ui/src/PaletteCard.tsx:396",
       "packages/ui/src/PaletteCard.tsx:397"
@@ -3442,7 +3454,7 @@
     "note": "Press (a minus) beside the keyframe count: removes the last keyframe, or the held one. Also its tooltip.",
     "refs": [
       "apps/web/src/features/about/AboutPage.tsx:113",
-      "apps/web/src/features/editor/Editor.tsx:1049",
+      "apps/web/src/features/editor/Editor.tsx:1050",
       "packages/ui/src/Keyframes.tsx:146"
     ]
   },
@@ -3450,7 +3462,7 @@
     "note": "Press (a minus) beside the keyframe count while several keyframes are held: removes them. Also its tooltip.",
     "refs": [
       "apps/web/src/features/about/AboutPage.tsx:113",
-      "apps/web/src/features/editor/Editor.tsx:1049"
+      "apps/web/src/features/editor/Editor.tsx:1050"
     ]
   },
   "Remove {hex}": {
@@ -3609,13 +3621,13 @@
   "Rising over 1 year": {
     "note": "Admin feature switch.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:56"
+      "apps/web/src/features/account/settings/flags.ts:62"
     ]
   },
   "Rising over 3 months": {
     "note": "Admin feature switch.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:52"
+      "apps/web/src/features/account/settings/flags.ts:58"
     ]
   },
   "Rising palettes and new features, about once a month, to {email}.": {
@@ -3688,7 +3700,7 @@
   "Save likes, collections and votes from accounts and their apps. When off, pages keep likes and changes to an account's collections until saving is back, other saves are refused, and reading still works.": {
     "note": "Settings, Site features (admins only): what the Saving switch does.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:67"
+      "apps/web/src/features/account/settings/flags.ts:73"
     ]
   },
   "Save or export": {
@@ -3771,7 +3783,7 @@
   "Saving": {
     "note": "Settings, Site features (admins only): the switch for every account's saves.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:66"
+      "apps/web/src/features/account/settings/flags.ts:72"
     ]
   },
   "Saving…": {
@@ -3817,13 +3829,13 @@
   "Search index updates": {
     "note": "Admin feature switch.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:36"
+      "apps/web/src/features/account/settings/flags.ts:42"
     ]
   },
   "Search is busy. Try again later.": {
     "note": "Error: the site's daily search budget is spent.",
     "refs": [
-      "apps/web/src/server/search/model.ts:181"
+      "apps/web/src/server/search/model.ts:221"
     ]
   },
   "Search palettes": {
@@ -3849,6 +3861,12 @@
     "note": "Search error: characters a search cannot hold.",
     "refs": [
       "apps/web/src/features/gallery/field.ts:73"
+    ]
+  },
+  "Searching and making palettes need no account. Your app asks you to sign in the first time you save one: choose Allow. It stays connected until you disconnect it or don't use it for a year.": {
+    "note": "MCP page: signing in from an app. Allow is the button on Grabient's own consent page, as that page says it.",
+    "refs": [
+      "apps/web/src/features/connect/McpServer.tsx:135"
     ]
   },
   "Searching…": {
@@ -3930,7 +3948,7 @@
   "Send sign-in links and codes and contact messages. When off, sign-in offers Google, and deletion emails and owner alerts still go.": {
     "note": "Settings, Site features (admins only): what the Email switch does.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:74"
+      "apps/web/src/features/account/settings/flags.ts:80"
     ]
   },
   "Send test": {
@@ -4051,14 +4069,14 @@
   "Show palettes as cards inside AI apps. When off, apps get a link to each picture.": {
     "note": "Admin: line under Palette view in AI apps.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:33"
+      "apps/web/src/features/account/settings/flags.ts:39"
     ]
   },
   "Show panel": {
     "note": "Press: shows the editor's side panel. Also its tooltip, before its key.",
     "refs": [
       "apps/web/src/features/editor/Corner.tsx:32",
-      "apps/web/src/features/editor/Editor.tsx:191"
+      "apps/web/src/features/editor/Editor.tsx:192"
     ]
   },
   "Show shortcuts": {
@@ -4071,7 +4089,7 @@
   "Show the newsletter to readers and send them its issues. Until it's on, only admins see its page and send themselves a test. Unsubscribing always works.": {
     "note": "Site features (admins): the newsletter switch's description.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:61"
+      "apps/web/src/features/account/settings/flags.ts:67"
     ]
   },
   "Show your display name on the palettes you liked first?": {
@@ -4222,7 +4240,7 @@
   "Similar palettes": {
     "note": "Heading and link: palettes like the one shown. Also the tooltip of the magnifier beside a palette's Edit and at the editor picture's corner, which opens them.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:739",
+      "apps/web/src/features/editor/Editor.tsx:740",
       "apps/web/src/features/editor/Sheet.tsx:595",
       "apps/web/src/features/editor/StaticPalette.tsx:141",
       "packages/ui/src/PaletteCard.tsx:278"
@@ -4302,7 +4320,7 @@
       "apps/web/src/features/newsletter/Picker.tsx:124",
       "apps/web/src/features/newsletter/Picker.tsx:151",
       "apps/web/src/features/newsletter/UnsubscribePage.tsx:25",
-      "apps/web/src/lib/query.ts:109",
+      "apps/web/src/lib/query.ts:120",
       "apps/web/src/server/editor/facts.ts:127",
       "apps/web/src/server/gallery/credit.ts:120",
       "apps/web/src/server/pipeline.ts:129"
@@ -4576,8 +4594,8 @@
   "The gradient": {
     "note": "Screen reader name of the editor's large picture of the palette.",
     "refs": [
-      "apps/web/src/features/editor/Editor.tsx:703",
-      "apps/web/src/features/editor/Editor.tsx:713"
+      "apps/web/src/features/editor/Editor.tsx:704",
+      "apps/web/src/features/editor/Editor.tsx:714"
     ]
   },
   "The issue didn't pass its checks, so nothing changed.": {
@@ -4883,7 +4901,7 @@
     "note": "Error line: the search rate limit was reached.",
     "refs": [
       "apps/web/src/features/gallery/account.ts:33",
-      "apps/web/src/server/search/model.ts:182"
+      "apps/web/src/server/search/model.ts:222"
     ]
   },
   "Travel": {
@@ -5319,12 +5337,6 @@
       "apps/web/src/app/AccountMenu.tsx:248"
     ]
   },
-  "Your app asks you to sign in when you add Grabient. Choose Allow. It stays connected until you disconnect it or don't use it for a year.": {
-    "note": "MCP page: signing in from an app.",
-    "refs": [
-      "apps/web/src/features/connect/McpServer.tsx:135"
-    ]
-  },
   "Your app's MCP settings": {
     "note": "MCP page: where the setup goes.",
     "refs": [
@@ -5589,7 +5601,7 @@
   "feature\u0004Email": {
     "note": "Settings, Site features (admins only): the switch for sign-in and contact email.",
     "refs": [
-      "apps/web/src/features/account/settings/flags.ts:72"
+      "apps/web/src/features/account/settings/flags.ts:78"
     ]
   },
   "frame\u00041w": {

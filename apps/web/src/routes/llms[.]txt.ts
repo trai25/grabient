@@ -10,7 +10,7 @@ export const Route = createFileRoute("/llms.txt")({
       GET: async ({ request }) => {
         const { mcpFacts } = await import("../server/seo/mcp.ts");
         return textResponse(
-          llmsText(publicOrigin(env, request), mcpFacts()),
+          llmsText(publicOrigin(env, request), mcpFacts(env)),
           "text/plain",
           AGENT_DATA
         );
